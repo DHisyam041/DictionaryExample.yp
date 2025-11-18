@@ -1,0 +1,22 @@
+mahasiswa = {
+    "nama": "Budi",
+    "umur": 20,
+    "jurusan": "Informatika"
+}
+
+print("Data Mahasiswa:", mahasiswa)
+
+# Mengakses value
+print("Nama:", mahasiswa["nama"])
+
+# Menambah data
+mahasiswa["alamat"] = "Jakarta"
+print("Setelah menambah alamat:", mahasiswa)
+
+# Mengubah value
+mahasiswa["umur"] = 21
+print("Setelah update umur:", mahasiswa)
+
+# Menghapus data
+del mahasiswa["jurusan"]
+print("Setelah menghapus jurusan:", mahasiswa)
